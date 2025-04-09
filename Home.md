@@ -4,7 +4,7 @@
 ## Assignments 
 #### *Character in Processing*
 This assingment was one of the very first experiences I had with coding and had the privellage of working on initially in the semester. 
-![my character](file:///Users/sophiekonkey/Documents/processingcharacter.png)[character in processing](file:///Users/sophiekonkey/Documents/processingcharacter.png)
+![my character](file:///Users/sophiekonkey/Documents/processingcharacter.png)
 
 #### *Data Visualization*
 During this assignment, I visited an interactive visualization of every line in Hamilton by Shirley Wu. It was a fun experience and I enjoyed playing around with the interactive data. Here were my answers and conclusions for this assignment:
